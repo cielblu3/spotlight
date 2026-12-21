@@ -30,3 +30,7 @@ Settings live in `%APPDATA%\Spotlight\config.ini`. To use another search engine,
 `cargo test`, then `cargo build --release`, then `installer\build.ps1` for the installer (needs NSIS 3). Build output goes to `target\` and `dist\`, which are not checked in.
 
 Silent install: `Spotlight-Setup-1.5.0.exe /S`. Settings are per user and are kept when you uninstall.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

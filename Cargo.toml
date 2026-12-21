@@ -3,6 +3,8 @@ name = "spotlight"
 version = "1.5.0"
 edition = "2024"
 description = "A lightweight, native Windows 11 launcher"
+license = "MIT"
+repository = "https://github.com/cielblu3/spotlight"
 
 [dependencies.windows]
 version = "0.62.2"
