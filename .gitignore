@@ -1,0 +1,11 @@
+# Build output
+/target
+/dist
+*.pdb
+
+# Editor and OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
